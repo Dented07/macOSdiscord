@@ -1,0 +1,169 @@
+/**
+ * @name macOS Discord
+ * @description Clean macOS Big Sur/Sonoma vibes for Discord
+ * @author WoodSquid
+ * @version 1.0
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* macOS Color Palette */
+  --background-primary: #1e1e1e;
+  --background-secondary: #2d2d2d;
+  --background-tertiary: #3a3a3a;
+  --background-accent: #007aff;
+  --text-normal: #ffffff;
+  --text-muted: #98989d;
+  --channeltext-normal: #ffffff;
+  
+  /* macOS Blur & Effects */
+  --blur-strength: 20px;
+  --border-radius: 12px;
+  --sidebar-width: 240px;
+  
+  /* Spacing like macOS */
+  --spacing-compact: 4px;
+  --spacing-normal: 8px;
+  --spacing-large: 16px;
+}
+
+/* San Francisco Font */
+* {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+/* Window Background - macOS style */
+.bg_b5c721, .container_fc4f04 {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%) !important;
+}
+
+/* Sidebar - Frosted glass effect */
+.sidebar_c89c73, .container_f1fd9c {
+  background: rgba(30, 30, 30, 0.7) !important;
+  backdrop-filter: blur(var(--blur-strength)) !important;
+  border-radius: var(--border-radius);
+  margin: 8px;
+}
+
+/* Server list styling */
+.wrapper_c51b4e {
+  background: rgba(45, 45, 45, 0.5) !important;
+  backdrop-filter: blur(var(--blur-strength)) !important;
+  padding: 8px 4px;
+}
+
+/* Server icons - macOS dock style */
+.listItem_fa7b36 {
+  margin: 4px 0;
+}
+
+.wrapper_c51b4e .circleIconButton_db6521 {
+  border-radius: 16px !important;
+  transition: all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
+}
+
+.wrapper_c51b4e .circleIconButton_db6521:hover {
+  border-radius: 20px !important;
+  transform: scale(1.1);
+}
+
+/* Channel list */
+.container_f6bfaf {
+  background: transparent !important;
+}
+
+.content_f6bfaf {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-radius: 8px;
+  margin: 2px 8px;
+  transition: all 0.15s ease;
+}
+
+.content_f6bfaf:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Chat area - macOS panel style */
+.chat_a7d72e {
+  background: rgba(30, 30, 30, 0.6) !important;
+  backdrop-filter: blur(var(--blur-strength)) !important;
+  border-radius: var(--border-radius);
+  margin: 8px 8px 8px 0;
+}
+
+/* Messages */
+.message_d5deea {
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background 0.1s ease;
+}
+
+.message_d5deea:hover {
+  background: rgba(255, 255, 255, 0.03) !important;
+}
+
+/* Buttons - macOS style */
+.button_afdfd9 {
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+}
+
+.button_afdfd9.lookFilled_dd4f85.colorBrand_dd4f85 {
+  background: #007aff !important;
+}
+
+.button_afdfd9:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+}
+
+/* Input box - macOS style */
+.scrollableContainer_d583a1 {
+  background: rgba(58, 58, 58, 0.6) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 10px !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+/* Title bar - macOS traffic lights */
+.typeWindows_d5ea94 {
+  background: rgba(30, 30, 30, 0.95) !important;
+  backdrop-filter: blur(var(--blur-strength)) !important;
+  padding-top: 8px !important;
+}
+
+/* Scrollbars - macOS style */
+::-webkit-scrollbar {
+  width: 8px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border-radius: 4px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* User panel at bottom */
+.container_f1fd9c {
+  background: rgba(45, 45, 45, 0.8) !important;
+  backdrop-filter: blur(20px) !important;
+  border-radius: 10px;
+  margin: 8px;
+}
+
+/* Modals - macOS panel style */
+.modal_c0acf0, .root_f9a4c9 {
+  background: rgba(30, 30, 30, 0.95) !important;
+  backdrop-filter: blur(40px) !important;
+  border-radius: 16px !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
